@@ -19,7 +19,7 @@ Year            2027
             └─ Day        what to do today
 ```
 
-The week is the hard part, because work and classes keep changing. In Odatt you set how much free time each day has, and your tasks are spread to fit it.
+The week is the hard part, because work and classes keep changing. In Odatt you set how much free time each day has, and your tasks are spread to fit it. Then you can plan the day by the clock: wake up at 6:00, train until 7:00, breakfast until 7:30.
 
 ## Screens
 
@@ -27,7 +27,7 @@ The week is the hard part, because work and classes keep changing. In Odatt you 
 
 | Screen | What it does |
 |---|---|
-| **Today** | Shows the day's tasks. Open one to see which yearly goal it comes from |
+| **Today** | Shows the day by the clock, with tasks from your goals and anything else you add. Open a task to see which yearly goal it comes from |
 | **Week** | Plans the week around your free time |
 | **Goals** | Shows each goal by phase, month and week |
 | **Report** | Shows a graph of how much of the plan you finished, by week, month or year |
